@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI;}
+body{
+background:linear-gradient(120deg,#1d2671,#c33764);
+color:white;
+scroll-behavior:smooth;
+}
+
+.navbar{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(0,0,0,0.7);
+backdrop-filter:blur(10px);
+display:flex;
+justify-content:space-between;
+padding:15px 40px;
+z-index:1000;
+}
+
+.navbar ul{display:flex;list-style:none;}
+.navbar li{margin-left:20px;}
+.navbar a{color:white;text-decoration:none;}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h2 span{
+color:#00ffd5;
+border-right:2px solid white;
+padding-right:5px;
+animation:typing 3s steps(15) infinite;
+}
+
+@keyframes typing{
+0%{width:0;}
+50%{width:100%;}
+100%{width:0;}
+}
+
+.section{
+padding:100px 40px;
+text-align:center;
+}
+
+.skill .bar{
+background:#444;
+height:10px;
+margin:10px 0;
+border-radius:20px;
+overflow:hidden;
+}
+
+.fill{
+height:10px;
+background:linear-gradient(to right,#00ffd5,#00ff88);
+animation:grow 2s;
+}
+
+.html{width:90%}
+.css{width:80%}
+.js{width:70%}
+
+@keyframes grow{from{width:0;}}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.project-card{
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(10px);
+padding:20px;
+border-radius:15px;
+transition:0.4s;
+box-shadow:0 0 20px rgba(0,0,0,0.4);
+}
+
+.project-card:hover{
+transform:translateY(-10px) scale(1.05);
+background:rgba(0,255,213,0.3);
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:black;
+}
+
+@media(max-width:600px){
+.navbar{flex-direction:column;}
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+<h1>Portfolio</h1>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section id="home" class="hero">
+<h2>Hello, I'm a <span>Web Developer</span></h2>
+<p>Designing futuristic and responsive web applications</p>
+</section>
+
+<section id="about" class="section">
+<h2>About Me</h2>
+<p>Creative full-stack developer passionate about real-time systems and UI animations.</p>
+</section>
+
+<section id="skills" class="section skill">
+<h2>Skills</h2>
+HTML <div class="bar"><div class="fill html"></div></div>
+CSS <div class="bar"><div class="fill css"></div></div>
+JavaScript <div class="bar"><div class="fill js"></div></div>
+</section>
+
+<section id="projects" class="section projects">
+<h2>Projects</h2>
+<div class="project-card">💬 Real-Time Chat App (WebSocket)</div>
+<div class="project-card">🏭 Smart Warehouse IoT System</div>
+<div class="project-card">🌐 Portfolio Website</div>
+</section>
+
+<section id="contact" class="section">
+<h2>Contact</h2>
+<p>Email: PortfolioCreator@gmail.com</p>
+</section>
+
+<footer>© 2026 DevFolio | Designed with ❤️</footer>
+
+</body>
+</html>
